@@ -1,0 +1,10 @@
+# build output
+fim
+*.o
+
+# runtime files created by fim
+baseline.db
+fim.log
+
+# scratch folder used by tests/run_tests.sh
+testdata/work/

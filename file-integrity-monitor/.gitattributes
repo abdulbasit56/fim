@@ -1,0 +1,3 @@
+# Keep Unix line endings so the Makefile and shell scripts work on Linux,
+# even if the project is copied or cloned on Windows.
+* text=auto eol=lf

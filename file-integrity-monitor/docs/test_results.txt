@@ -1,0 +1,11 @@
+PLACEHOLDER: this file has not been generated yet.
+
+The project was written on a Windows machine without a Linux compiler, so the
+tests have not been run. On Linux (or WSL Ubuntu, inside ~/), run from the
+project root:
+
+    make clean && make
+    make test 2>&1 | tee docs/test_results.txt
+
+That overwrites this file with the real test output (11 PASS/FAIL lines plus a
+summary). Take a screenshot of the terminal for the report.
